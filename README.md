@@ -1,8 +1,8 @@
 <div align="center">
 
 # Ritesh Patil
-### AI Engineer · Agentic & Hybrid RAG · SAP BTP & Enterprise AI
 
+**AI Engineer** · Agentic & Hybrid RAG · SAP BTP & Enterprise AI  
 `Pune, India` · `OCI GenAI Professional`
 
 <br/>
@@ -22,7 +22,7 @@
 
 I'm an **AI Engineer** working across **Generative AI**, **Hybrid RAG & Agentic systems**, **LoRA fine-tuning**, and **enterprise SAP integrations**. My work spans the full engineering lifecycle — from hybrid vector search and automated eval gates to containerized APIs and cloud deployments.
 
-Currently at **Abhiyanta India Solutions**, engineering enterprise applications on **SAP BTP** and **SAP AI Core**, while building open-source systems around **Google ADK**, **PEFT/LoRA**, and **FastMCP**.
+Currently at **Abhiyanta India Solutions**, engineering enterprise applications on **SAP BTP** and **SAP AI Core**, while building open-source tooling around **Google ADK**, **PEFT/LoRA**, and **FastMCP**.
 
 | Focus Area | Engineering Patterns | Reference |
 | --- | --- | --- |
@@ -32,7 +32,7 @@ Currently at **Abhiyanta India Solutions**, engineering enterprise applications 
 
 ---
 
-### What I'm Building Right Now
+### Active Engineering Focus
 
 #### [Cairn — Multi-Agent Hybrid RAG Workbench](https://github.com/riteshpp05/google-adk-hybrid-rag-evals)
 Multi-agent hybrid RAG platform built on **Google ADK** with dual inference routing (**Groq LPU** and **Google Gemini** failover), local `BAAI/bge-m3` embeddings, and **PostgreSQL + `pgvector`** Reciprocal Rank Fusion (`HNSW` cosine + `GIN` `tsvector`). Ships with SSE stage telemetry, per-turn faithfulness grading, a 20-case **DeepEval** CI gate, and Playwright E2E coverage.  
@@ -66,13 +66,9 @@ Deterministic **SAP Datasphere CSN** JSON-to-`.docx` specification compiler buil
 Executive financial cockpit and RFP/tender intelligence suite unifying **Zoho Books** and **Zoho CRM** synchronization into **Supabase PostgreSQL**, paired with **ChromaDB** retrieval, **FastAPI**, **React 19**, and private local inference via `llama.cpp` and Nomic embeddings.  
 `Python` `FastAPI` `React 19` `TypeScript` `Supabase` `ChromaDB` `llama.cpp` `Docker`
 
-#### [`Medical-chatbot`](https://github.com/riteshpp05/Medical-chatbot)
-Production RAG pipeline for clinical query resolution over a **637-page medical knowledge base**. Sentence Transformer embeddings + Pinecone vector search orchestrated with **LangChain + GPT-4**, containerized and deployed on **AWS EC2** via ECR and GitHub Actions CI/CD.  
-`LangChain` `GPT-4` `Pinecone` `AWS EC2` `Docker` `GitHub Actions`
-
 <div align="center">
 
-**[View All 27 Repositories →](https://github.com/riteshpp05?tab=repositories)**
+**[View All Repositories →](https://github.com/riteshpp05?tab=repositories)**
 
 </div>
 
@@ -97,7 +93,6 @@ Production RAG pipeline for clinical query resolution over a **637-page medical 
 ![Supabase](https://img.shields.io/badge/Supabase-0F172A?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
 ![SQLite](https://img.shields.io/badge/SQLite-0F172A?style=for-the-badge&logo=sqlite&logoColor=60A5FA)
 ![FAISS](https://img.shields.io/badge/FAISS-0F172A?style=for-the-badge&logo=meta&logoColor=38BDF8)
-![Pinecone](https://img.shields.io/badge/Pinecone-0F172A?style=for-the-badge)
 
 **Languages, APIs & Cloud**
 
@@ -151,21 +146,13 @@ Production RAG pipeline for clinical query resolution over a **637-page medical 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=riteshpp05&theme=github_dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=riteshpp05&theme=default" />
-  <img width="95%" alt="GitHub Profile Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=riteshpp05&theme=github_dark" />
-</picture>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=riteshpp05&theme=github_dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=riteshpp05&theme=default" />
-  <img height="185" alt="Top Languages by Repo" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=riteshpp05&theme=github_dark" />
+  <img height="165" alt="GitHub Profile Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=riteshpp05&theme=github_dark" />
 </picture>
 &nbsp;
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=riteshpp05&theme=github_dark&utcOffset=5.5" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=riteshpp05&theme=default&utcOffset=5.5" />
-  <img height="185" alt="Commit Activity (IST)" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=riteshpp05&theme=github_dark&utcOffset=5.5" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=riteshpp05&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=riteshpp05&theme=default" />
+  <img height="165" alt="Top Languages by Repo" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=riteshpp05&theme=github_dark" />
 </picture>
 
 </div>
