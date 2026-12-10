@@ -1,103 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="224" viewBox="0 0 920 224" role="img" aria-label="Ritesh Patil — AI Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="200" viewBox="0 0 920 200" role="img" aria-label="Ritesh Patil — AI Engineer">
   <defs>
-    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="royal-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="60%" stop-color="#f6f8fa"/>
-      <stop offset="100%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
     </linearGradient>
-    <linearGradient id="panel-light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f6f8fa"/>
-      <stop offset="100%" stop-color="#eef2f6"/>
+    <linearGradient id="royal-gold-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b48a28"/>
+      <stop offset="100%" stop-color="#d4af37"/>
     </linearGradient>
-    <linearGradient id="accent-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0969da" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#8250df" stop-opacity="0.45"/>
-    </linearGradient>
-    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#e1e6ec"/>
-    </pattern>
+    <radialGradient id="royal-glow-light" cx="84%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#1e40af" stop-opacity="0.07"/>
+      <stop offset="65%" stop-color="#b48a28" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card-clip-light">
+      <rect x="1" y="1" width="918" height="198" rx="13"/>
+    </clipPath>
   </defs>
 
-  <!-- Base Frame -->
-  <rect x="0.5" y="0.5" width="919" height="223" rx="14" fill="url(#bg-light)" stroke="#d0d7de" stroke-width="1"/>
-  <rect x="1" y="1" width="918" height="222" rx="13" fill="url(#grid-light)" opacity="0.85"/>
-  <rect x="36" y="1" width="218" height="2" rx="1" fill="url(#accent-line-light)"/>
-
-  <!-- Left Identity Column -->
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <!-- Status Eyebrow Pill -->
-    <rect x="36" y="28" width="218" height="24" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
-    <circle cx="51" cy="40" r="3.5" fill="#1a7f37"/>
-    <text x="63" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#57606a">AI SYSTEMS · RAG · SAP BTP</text>
-
-    <!-- Main Name & Role -->
-    <text x="36" y="96" font-size="38" font-weight="700" letter-spacing="-0.8" fill="#1f2328">Ritesh Patil</text>
-    <text x="36" y="126" font-size="15" font-weight="500" fill="#424a53">AI Engineer — Production LLMs, Evals &amp; Enterprise Integrations</text>
-
-    <!-- Divider -->
-    <line x1="36" y1="146" x2="478" y2="146" stroke="#d8dee4" stroke-width="1"/>
-
-    <!-- Metadata Line -->
-    <text x="36" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#57606a">Abhiyanta India Solutions   |   Pune, India   |   OCI GenAI Pro</text>
-
-    <!-- Core Capability Pills -->
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600">
-      <rect x="36" y="182" width="88" height="22" rx="5" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-      <text x="80" y="196.5" text-anchor="middle" fill="#0969da">Google ADK</text>
-
-      <rect x="132" y="182" width="88" height="22" rx="5" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-      <text x="176" y="196.5" text-anchor="middle" fill="#0969da">LoRA / PEFT</text>
-
-      <rect x="228" y="182" width="76" height="22" rx="5" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-      <text x="266" y="196.5" text-anchor="middle" fill="#0969da">FastMCP</text>
-
-      <rect x="312" y="182" width="76" height="22" rx="5" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-      <text x="350" y="196.5" text-anchor="middle" fill="#0969da">pgvector</text>
-
-      <rect x="396" y="182" width="76" height="22" rx="5" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-      <text x="434" y="196.5" text-anchor="middle" fill="#0969da">SAP BTP</text>
+  <!-- Crisp Pearl & Royal Navy Surface -->
+  <rect x="0.5" y="0.5" width="919" height="199" rx="14" fill="url(#royal-bg-light)" stroke="#cbd5e1" stroke-width="1"/>
+  <g clip-path="url(#card-clip-light)">
+    <rect x="1" y="1" width="918" height="198" fill="url(#royal-glow-light)"/>
+    <g fill="none" stroke-width="1" opacity="0.16">
+      <circle cx="812" cy="100" r="112" stroke="#1e3a8a"/>
+      <circle cx="812" cy="100" r="76" stroke="#b48a28"/>
+      <circle cx="812" cy="100" r="42" stroke="#1d4ed8"/>
     </g>
   </g>
 
-  <!-- Right Architecture Topology Card -->
-  <g>
-    <rect x="508" y="22" width="380" height="180" rx="10" fill="url(#panel-light)" stroke="#d0d7de" stroke-width="1"/>
-    <text x="526" y="44" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#57606a">SYSTEM ARCHITECTURE</text>
-    <text x="870" y="44" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#1a7f37">VERIFIED</text>
-    <line x1="526" y1="53" x2="870" y2="53" stroke="#d8dee4" stroke-width="1"/>
+  <!-- Subtle Top Gold Hairline -->
+  <rect x="44" y="1" width="132" height="2.5" rx="1.25" fill="url(#royal-gold-light)"/>
 
-    <!-- Orthogonal Flow Connectors -->
-    <path d="M 684 88 L 706 88" stroke="#0969da" stroke-width="1.4" fill="none"/>
-    <polygon points="704,84.5 711,88 704,91.5" fill="#0969da"/>
+  <!-- Left: Minimal Executive Identity -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="44" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="2.2" fill="#9a7316">AI ENGINEER</text>
 
-    <path d="M 791 112 L 791 128 L 605 128 L 605 138" stroke="#afb8c1" stroke-width="1.4" fill="none"/>
-    <polygon points="601.5,136 605,143 608.5,136" fill="#0969da"/>
+    <text x="44" y="92" font-size="40" font-weight="700" letter-spacing="-0.8" fill="#0f172a">Ritesh Patil</text>
 
-    <path d="M 684 164 L 706 164" stroke="#1a7f37" stroke-width="1.4" fill="none"/>
-    <polygon points="704,160.5 711,164 704,167.5" fill="#1a7f37"/>
+    <text x="44" y="122" font-size="15.5" font-weight="500" letter-spacing="0.2" fill="#334155">GenAI  ·  Hybrid RAG  ·  Enterprise SAP AI</text>
 
-    <!-- Node 1: Guard & Route -->
-    <rect x="526" y="66" width="158" height="44" rx="7" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-    <circle cx="540" cy="80" r="3" fill="#0969da"/>
-    <text x="550" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#1f2328">01 GUARD &amp; ROUTE</text>
-    <text x="538" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#57606a">Prompt Guard · SQL RO</text>
+    <!-- Only Essential Keywords -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+      <rect x="44" y="144" width="96" height="24" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="92" y="160" text-anchor="middle" fill="#1e3a8a">Google ADK</text>
 
-    <!-- Node 2: Hybrid Retrieval -->
-    <rect x="712" y="66" width="158" height="44" rx="7" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-    <circle cx="726" cy="80" r="3" fill="#8250df"/>
-    <text x="736" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#1f2328">02 HYBRID RAG</text>
-    <text x="724" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#57606a">bge-m3 + pgvector RRF</text>
+      <rect x="150" y="144" width="98" height="24" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="199" y="160" text-anchor="middle" fill="#1e3a8a">LoRA / PEFT</text>
 
-    <!-- Node 3: Model & MCP -->
-    <rect x="526" y="142" width="158" height="44" rx="7" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-    <circle cx="540" cy="156" r="3" fill="#bc4c00"/>
-    <text x="550" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#1f2328">03 AGENTS &amp; MCP</text>
-    <text x="538" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#57606a">ADK · Qwen LoRA · SAP</text>
+      <rect x="258" y="144" width="84" height="24" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="300" y="160" text-anchor="middle" fill="#1e3a8a">FastMCP</text>
 
-    <!-- Node 4: Evals & Ship -->
-    <rect x="712" y="142" width="158" height="44" rx="7" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
-    <circle cx="726" cy="156" r="3" fill="#1a7f37"/>
-    <text x="736" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#1f2328">04 EVAL &amp; SHIP</text>
-    <text x="724" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" fill="#57606a">DeepEval · Rollback</text>
+      <rect x="352" y="144" width="84" height="24" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="394" y="160" text-anchor="middle" fill="#1e3a8a">SAP BTP</text>
+    </g>
+  </g>
+
+  <!-- Vertical Hairline Divider -->
+  <line x1="560" y1="38" x2="560" y2="164" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- Right: Clean Key Highlights -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <circle cx="592" cy="56" r="3" fill="#b48a28"/>
+    <text x="606" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#64748b">ROLE</text>
+    <text x="606" y="69" font-size="13.5" font-weight="600" fill="#0f172a">Abhiyanta India Solutions</text>
+
+    <circle cx="592" cy="102" r="3" fill="#1d4ed8"/>
+    <text x="606" y="97" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#64748b">FOCUS</text>
+    <text x="606" y="115" font-size="13.5" font-weight="600" fill="#0f172a">Production LLMs, RAG &amp; Evals</text>
+
+    <circle cx="592" cy="148" r="3" fill="#b48a28"/>
+    <text x="606" y="143" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#64748b">CREDENTIAL</text>
+    <text x="606" y="161" font-size="13.5" font-weight="600" fill="#0f172a">OCI GenAI Professional</text>
   </g>
 </svg>
