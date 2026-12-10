@@ -3,7 +3,7 @@
 # Ritesh Patil
 ### AI Engineer · Agentic & Hybrid RAG · SAP BTP & Enterprise AI
 
-`Pune, India` · `Abhiyanta India Solutions` · `OCI GenAI Professional`
+`Pune, India` · `OCI GenAI Professional`
 
 <br/>
 
