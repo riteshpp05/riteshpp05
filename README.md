@@ -1,166 +1,65 @@
-<div align="center">
+# Ritesh Patil
 
-# Hey, I'm Ritesh Patil 👋
-### AI Engineer • GenAI • RAG Systems • Enterprise AI
+**AI Engineer** · Agentic & Hybrid RAG Systems · SAP BTP & Enterprise Integrations  
+Pune, India · [Portfolio](https://ritesh-tech-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ritesh-patil-32946b26b/) · [Email](mailto:riteshpatil702811@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritesh-patil-32946b26b/)
-[![Gmail](https://img.shields.io/badge/Gmail-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:riteshpatil702811@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/riteshpp05)
-[![Oracle](https://img.shields.io/badge/Oracle_OCI_GenAI_Certified-F80000?style=for-the-badge&logo=oracle&logoColor=white)](#-certifications)
-
-</div>
+I build production LLM, retrieval, and enterprise AI systems across Python, Google ADK, and SAP BTP—focusing on deterministic guardrails, automated evaluations, and private or hybrid model routing. Currently engineering enterprise AI and cloud applications at **Abhiyanta India Solutions**.
 
 ---
 
-### 🧠 About Me
+## Selected Systems
 
-> *I build AI systems that work in the real world — not just in notebooks.*
+### [Cairn (`google-adk-hybrid-rag-evals`)](https://github.com/riteshpp05/google-adk-hybrid-rag-evals)
+Multi-agent hybrid RAG workbench built on **Google ADK** with dual inference routing (**Groq LPU** and **Google Gemini** failover), local `BAAI/bge-m3` embeddings, and **PostgreSQL + `pgvector`** Reciprocal Rank Fusion (`HNSW` cosine + `GIN` `tsvector`). Includes SSE stage telemetry, live faithfulness grading, a 20-case **DeepEval** CI gate, and Playwright E2E tests.  
+`Google ADK` `FastAPI` `PostgreSQL` `pgvector` `Groq` `Gemini` `DeepEval` `React` `Docker`
 
-I'm an **AI Engineer** specializing in **Generative AI**, **LLM/RAG systems**, and **enterprise-grade AI solutions**. I work across the full lifecycle — from designing retrieval pipelines and training vision models to deploying containerized AI services on cloud infrastructure.
+### [`llm-lora-finetuning`](https://github.com/riteshpp05/llm-lora-finetuning)
+End-to-end LoRA fine-tuning pipeline (`r=16`) for `Qwen2.5-0.5B-Instruct` and `Qwen2.5-1.5B-Instruct` focused on Text-to-SQL with T4 `fp16`/`fp32` adapter precision handling, adapter merging, exact-match and `EXPLAIN QUERY PLAN` evaluation, and read-only SQLite execution guards (`PRAGMA query_only`).  
+`PyTorch` `Transformers` `PEFT` `TRL` `Qwen2.5` `SQLite`
 
-Currently engineering **enterprise applications on SAP BTP** at Abhiyanta India Solutions while building **Agentic AI platforms** and **financial intelligence systems** powered by local LLMs.
+### [`sap-joule-mcp-gateway`](https://github.com/riteshpp05/sap-joule-mcp-gateway)
+Dual-mode **FastMCP** (Streamable-HTTP / SSE) and **FastAPI** OpenAPI 3.0 gateway connecting **SAP Joule** and MCP clients to **SAP S/4HANA** and **BTP ADT** (`/sap/bc/adt/*`). Automates ST22 short-dump triage, ABAP Unit regression gating with atomic rollback, CTS transport validation, BTP OAuth connectivity, and Prometheus observability.  
+`Python` `FastAPI` `FastMCP` `SAP Joule` `SAP BTP` `OAuth 2.0` `Docker`
 
----
+### [UC15 (`GST-Compliance`)](https://github.com/riteshpp05/GST-Compliance)
+Statutory India GST validation and resolution platform integrated with **SAP S/4HANA** live **OData V4** ledgers. Combines a deterministic 6-gate rule engine (GSTIN Mod-36 checksum, HSN/SAC, tax rates, Place of Supply, E-Way Bill, Section 17(5) blocked credit), React 18 cockpit, RAG Tax Copilot, and a 129-test suite.  
+`Python` `FastAPI` `SAP S/4HANA` `OData V4` `React` `Tailwind CSS`
 
-### 🔥 What I'm Building Right Now
+### [`csn2docx` (`Datasphare-Docs-Scannar`)](https://github.com/riteshpp05/Datasphare-Docs-Scannar)
+Deterministic **SAP Datasphere CSN** JSON-to-`.docx` specification compiler built on a decoupled AST pipeline with cycle-safe multi-hop lineage resolution and thread-pool batch concurrency—processing 100+ CSN exports in parallel within ~41 MB peak RAM and zero LLM hallucination risk.  
+`Python` `FastAPI` `Pydantic` `python-docx` `SAP Datasphere`
 
-#### 🏗️ CEO-Tower — GenAI Financial Intelligence
-Enterprise AI platform with real-time financial analytics, exception detection, and AI-driven proposal generation. Integrates Zoho Books APIs, powered by local LLMs (Llama.cpp) and RAG pipelines.
-`Python` `FastAPI` `Flask` `Llama.cpp` `RAG` `Supabase` `Docker`
+### [`Tower-CEO`](https://github.com/riteshpp05/Tower-CEO)
+Executive financial cockpit and RFP/tender intelligence suite unifying **Zoho Books** and **Zoho CRM** synchronization into **Supabase PostgreSQL**, paired with **ChromaDB** retrieval, **FastAPI**, **React 19**, and private local inference via `llama.cpp` and Nomic embeddings.  
+`Python` `FastAPI` `React 19` `TypeScript` `Supabase` `ChromaDB` `llama.cpp` `Docker`
 
-#### 🏢 Master Data Governance — SAP BTP
-Metadata-driven, table-agnostic MDR platform supporting 15+ enterprise data entities. Features fuzzy duplicate detection (Levenshtein, Dice, Soundex), multi-stage approval workflows, and full RBAC governance.
-`SAP CAP` `Node.js` `SAP HANA Cloud` `OData V4` `XSUAA` `BPA`
-
----
-
-### 🚀 Featured Projects
-
-#### [🔗 Multimodal-RAG](https://github.com/riteshpp05/Multimodal-RAG)
-Fully offline multimodal RAG system — zero cloud dependency. Semantic retrieval across PDFs & OCR-extracted data using **Ollama (Llama 2 7B)**, **FAISS** vector search, and stateful multi-turn conversational memory via **LangGraph + SQLite**.
-`Ollama` `LangGraph` `FAISS` `SQLite` `OCR`
-
-#### [🔗 Medical-chatbot](https://github.com/riteshpp05/Medical-chatbot)
-Production RAG pipeline for clinical query resolution over a **637-page medical knowledge base**. Sentence Transformer embeddings + Pinecone vector search, orchestrated with **LangChain + GPT-4**. Deployed on **AWS EC2** with Docker & GitHub Actions CI/CD.
-`LangChain` `GPT-4` `Pinecone` `AWS` `Docker` `CI/CD`
-
-#### [🔗 GST-Compliance](https://github.com/riteshpp05/GST-Compliance)
-Automated GST compliance and financial document processing system with intelligent data extraction and validation.
-`Python` `FastAPI`
-
-#### [🔗 Brand-monitor](https://github.com/riteshpp05/Brand-monitor)
-AI-powered brand monitoring and analytics platform for real-time brand intelligence and competitive analysis.
-`Python` `AI/ML`
-
-#### [🔗 ARIS](https://github.com/riteshpp05/ARIS)
-AI Research & Intelligence System — an intelligent research assistant for automated information gathering and analysis.
-`Python` `AI` `NLP`
-
-#### [🔗 Datasphare-Docs-Scannar](https://github.com/riteshpp05/Datasphare-Docs-Scannar)
-Intelligent document scanning and data extraction pipeline with automated processing and structured output generation.
-`Python` `OCR` `Document AI`
-
-<div align="center">
-
-**[📂 View All Repositories →](https://github.com/riteshpp05?tab=repositories)**
-
-</div>
+More work: [All Repositories →](https://github.com/riteshpp05?tab=repositories)
 
 ---
 
-### 🛠️ Tech Stack
+## Technical Stack
 
-**AI / ML & Generative AI**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-**Vector Databases & Retrieval**
-
-![FAISS](https://img.shields.io/badge/FAISS-0099FF?style=for-the-badge&logo=meta&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logo=pinecone&logoColor=white)
-
-**Languages & Frameworks**
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-
-**Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![SageMaker](https://img.shields.io/badge/SageMaker-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-
-**SAP & Enterprise**
-
-![SAP BTP](https://img.shields.io/badge/SAP_BTP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
-![SAP CAP](https://img.shields.io/badge/SAP_CAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
-![SAP HANA](https://img.shields.io/badge/SAP_HANA_Cloud-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
-![OData](https://img.shields.io/badge/OData_V4-E3008C?style=for-the-badge&logoColor=white)
+| Domain | Technologies |
+| --- | --- |
+| **LLM, RAG & Evals** | Google ADK, LangGraph, LangChain, LoRA / PEFT, TRL, `llama.cpp`, Ollama, DeepEval, `pgvector`, FAISS, ChromaDB, Pinecone |
+| **Backend & Data** | Python, FastAPI, FastMCP, Node.js, Express, REST / OpenAPI 3.0, SSE, PostgreSQL, Supabase, SQLite |
+| **SAP & Enterprise** | SAP BTP (Cloud Foundry), SAP CAP, CDS, SAP HANA Cloud, OData V4, XSUAA, SAP AI Core, SAP Joule, S/4HANA ADT / OData |
+| **Cloud, CV & Delivery** | AWS (EC2, SageMaker), Docker, GitHub Actions, Pytest, Playwright, YOLO, TensorFlow Lite, OpenCV, React, TypeScript |
 
 ---
 
-### 💼 Experience
+## Experience
 
-| Role | Company | Period |
-|------|---------|--------|
-| **AI Engineer Intern** | Abhiyanta India Solutions | `Jun 2026 – Present` |
-| **Machine Learning Engineer** | Automation Teknix | `Nov 2025 – Mar 2026` |
-| **Software Engineer Intern** | Jnana Prabodhini | `Jan 2025 – Jun 2025` |
-
----
-
-### 🎓 Education
-
-| Degree | Institution | Year |
-|--------|-------------|------|
-| **P.G. Diploma in AI & ML** | MIT-WPU | `2024 – 2025` |
-| **BSc Computer Science** | Abasaheb Garware College | `2020 – 2023` |
+| Role | Organization | Period | Focus |
+| --- | --- | --- | --- |
+| **AI Engineer** | Abhiyanta India Solutions | `Jun 2026 – Present` | Enterprise AI, SAP BTP, SAP AI Core, Agentic & RAG workflows |
+| **Machine Learning Engineer** | Automation Teknix | `Nov 2025 – Mar 2026` | Industrial YOLO defect detection, SageMaker, TFLite edge deployment |
+| **Software Engineer Intern** | Jnana Prabodhini | `Jan 2025 – Jun 2025` | Offline/online Virtual Kiosk platforms, AngularJS, responsive UIs |
 
 ---
 
-### 🏅 Certifications
+## Education & Certification
 
-- 🏆 **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** — LLM, RAG
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=riteshpp05&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=riteshpp05&theme=github_dark" width="95%" alt="Contribution Graph" />
-
-</div>
-
----
-
-<div align="center">
-
-### 💬 Let's Connect
-
-**Open to freelance & full-time opportunities in AI Engineering, GenAI, and Enterprise AI.**
-
-[![Email Me](https://img.shields.io/badge/📧_riteshpatil702811@gmail.com-0ea5e9?style=for-the-badge)](mailto:riteshpatil702811@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritesh-patil-32946b26b/)
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=riteshpp05&style=for-the-badge&color=58a6ff&label=PROFILE+VIEWS)
-
-</div>
+- **P.G. Diploma in AI & ML** — MIT World Peace University (MIT-WPU) (`2024 – 2025`)
+- **B.Sc. Computer Science** — Abasaheb Garware College, Pune (`2020 – 2023`)
+- **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** — LLM & RAG
