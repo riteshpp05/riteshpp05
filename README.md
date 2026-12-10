@@ -24,11 +24,11 @@ I'm an **AI Engineer** working across **Generative AI**, **Hybrid RAG & Agentic 
 
 Currently at **Abhiyanta India Solutions**, engineering enterprise applications on **SAP BTP** and **SAP AI Core**, while building open-source tooling around **Google ADK**, **PEFT/LoRA**, and **FastMCP**.
 
-| Focus Area | Engineering Patterns | Reference |
+| Focus Area | Engineering Patterns | Core Stack |
 | --- | --- | --- |
-| **Hybrid RAG & Evals** | Multi-agent routing, `pgvector` RRF, DeepEval CI gates, SSE telemetry | [`google-adk-hybrid-rag-evals`](https://github.com/riteshpp05/google-adk-hybrid-rag-evals) |
-| **Model Adaptation** | `Qwen2.5` LoRA (`fp16`/`fp32`), `EXPLAIN` SQL evals, read-only guards | [`llm-lora-finetuning`](https://github.com/riteshpp05/llm-lora-finetuning) |
-| **Enterprise SAP & AI** | FastMCP + Joule gateways, S/4HANA OData compliance, CAP governance | [`sap-joule-mcp-gateway`](https://github.com/riteshpp05/sap-joule-mcp-gateway) |
+| **Hybrid RAG & Evals** | Multi-agent routing, `pgvector` RRF, DeepEval CI gates, SSE telemetry | `Google ADK` · `PostgreSQL` · `FastAPI` |
+| **Model Adaptation** | `Qwen2.5` LoRA (`fp16`/`fp32`), `EXPLAIN` SQL evals, read-only guards | `PyTorch` · `PEFT` · `TRL` · `SQLite` |
+| **Enterprise SAP & AI** | FastMCP + Joule gateways, S/4HANA OData compliance, CAP governance | `SAP BTP` · `CAP` · `FastMCP` · `OData V4` |
 
 ---
 
@@ -38,7 +38,7 @@ Currently at **Abhiyanta India Solutions**, engineering enterprise applications 
 Multi-agent hybrid RAG platform built on **Google ADK** with dual inference routing (**Groq LPU** and **Google Gemini** failover), local `BAAI/bge-m3` embeddings, and **PostgreSQL + `pgvector`** Reciprocal Rank Fusion (`HNSW` cosine + `GIN` `tsvector`). Ships with SSE stage telemetry, per-turn faithfulness grading, a 20-case **DeepEval** CI gate, and Playwright E2E coverage.  
 `Google ADK` `FastAPI` `PostgreSQL` `pgvector` `Groq` `Gemini` `DeepEval` `React` `Docker`
 
-#### Master Data Governance & Enterprise AI — SAP BTP
+#### [Master Data Governance & Enterprise AI — SAP BTP](https://ritesh-tech-portfolio.vercel.app/projects/mdr)
 Metadata-driven, table-agnostic Master Data Repository (MDR) on **SAP BTP** supporting 20+ enterprise entities with 3-tier fuzzy duplicate detection (Levenshtein, Sørensen–Dice, Soundex), multi-stage **SAP Build Process Automation** approvals, **XSUAA / RBAC**, and **SAP AI Core / Joule** integrations.  
 `SAP CAP` `Node.js` `SAP HANA Cloud` `OData V4` `XSUAA` `SAP AI Core` `BPA`
 
